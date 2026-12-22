@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bundled API for countries, states, cities, IP geolocation, and live exchange rates
+APOGEOAPI provides a comprehensive REST API delivering geographic data including countries, states, cities, timezones, IP geolocation, and real-time currency exchange rates. Over 250 countries, 150K+ cities, and 161 currencies are available, with pagination, filtering, and sorting support. Free tier offers 1,000 requests per month without a credit card.
 
-**Areas:** Geocoding · Public APIs
+**Areas:** Geocoding · Public APIs · Location Data · Currency Exchange · REST API
 
 ## ApogeoAPI on APIs.io
 
@@ -91,15 +91,21 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://apogeoapi.com)
+- [Documentation](https://apogeoapi.com/docs)
+- [Getting started](https://apogeoapi.com/docs/quickstart/curl)
+- [Pricing](https://apogeoapi.com/pricing)
 - [Blog](https://apogeoapi.com/blog)
+- [Terms of service](https://apogeoapi.com/terms)
+- [Privacy policy](https://apogeoapi.com/privacy)
+- [Status](https://apogeoapi.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 5.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -129,8 +135,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/apogeoapi/](https://apis.io/providers/apogeoapi/).
 
